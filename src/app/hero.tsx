@@ -20,7 +20,7 @@ export default function Hero() {
         )}
       </div>
       
-      <div className="absolute inset-0 bg-background/70 md:bg-gradient-to-r from-background/80 to-transparent"></div>
+      <div className="absolute inset-0 bg-background/70"></div>
 
       <div className="relative container mx-auto px-4">
         <div className="max-w-2xl text-center md:text-left">
