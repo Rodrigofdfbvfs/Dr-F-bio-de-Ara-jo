@@ -20,7 +20,7 @@ export default function Hero() {
         )}
       </div>
       
-      <div className="absolute inset-0 bg-black/30"></div>
+      <div className="absolute inset-0 bg-black/10"></div>
 
       <div className="relative container mx-auto px-4">
         <div className="max-w-2xl text-center md:text-left">
