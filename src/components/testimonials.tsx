@@ -41,19 +41,14 @@ export default function Testimonials() {
         >
           <CarouselContent>
             {feedbackImages.map((feedback, index) => (
-              <CarouselItem key={index} className="md:basis-1/2 lg:basis-1/3">
+              <CarouselItem key={index} className="md:basis-1/2 lg:basis-1/3 slide">
                 <div className="p-1 h-full">
-                  <Card className="shadow-lg bg-card/90 text-card-foreground overflow-hidden">
-                    <CardContent className="p-0">
-                      <Image
-                        src={feedback.src}
-                        alt={feedback.alt}
-                        width={400}
-                        height={400}
-                        className="aspect-square object-cover w-full h-full"
-                      />
-                    </CardContent>
-                  </Card>
+                  <Image
+                    src={feedback.src}
+                    alt={feedback.alt}
+                    width={400}
+                    height={400}
+                  />
                 </div>
               </CarouselItem>
             ))}
