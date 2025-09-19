@@ -32,7 +32,7 @@ export default function About() {
             </div>
             <div className="mt-8 text-center md:text-center w-full">
                 <a href="https://wa.me/5511987654321" target="_blank" rel="noopener noreferrer" className="inline-block">
-                    <Button size="lg" className="font-sans font-bold text-lg">
+                    <Button size="lg" className="btn-3d">
                         Agendar atendimento
                     </Button>
                 </a>
