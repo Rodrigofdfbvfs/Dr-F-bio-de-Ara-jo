@@ -28,7 +28,7 @@ export default function Hero() {
             <p className="font-body text-gray-100 leading-relaxed text-[clamp(16px,2vw,20px)] mb-10 max-w-[55ch] mx-auto md:mx-0">
               A neuropsicanálise une conhecimento e acolhimento para ajudar você a superar desafios emocionais, transformar padrões e construir uma vida mais equilibrada.
             </p>
-            <a href="https://wa.me/5511000000000" target="_blank" rel="noopener noreferrer">
+            <a href="https://wa.me/5511987654321" target="_blank" rel="noopener noreferrer">
                 <Button
                     size="lg"
                     className="font-sans font-bold text-base bg-white text-foreground transition-all duration-300 hover:bg-white/90 hover:shadow-contact hover:-translate-y-0.5 h-auto px-6 py-3.5 rounded-xl"

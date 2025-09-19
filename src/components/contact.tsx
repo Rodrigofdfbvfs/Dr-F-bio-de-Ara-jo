@@ -13,7 +13,7 @@ export default function Contact() {
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button asChild size="lg" className="font-sans font-bold text-lg bg-primary text-primary-foreground transition-all duration-400 hover:bg-primary/90 hover:shadow-contact">
-                <a href="https://wa.me/5511000000000" target="_blank" rel="noopener noreferrer">
+                <a href="https://wa.me/5511987654321" target="_blank" rel="noopener noreferrer">
                     <Send className="mr-2 h-5 w-5"/>
                     Agendar pelo WhatsApp
                 </a>

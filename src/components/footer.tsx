@@ -13,7 +13,7 @@ export default function Footer() {
               </a>
             </Button>
             <Button asChild variant="ghost" size="icon" className="text-background hover:bg-primary/50 hover:text-background">
-              <a href="https://wa.me/5511000000000" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+              <a href="https://wa.me/5511987654321" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
                 <Send className="h-5 w-5" />
               </a>
             </Button>
