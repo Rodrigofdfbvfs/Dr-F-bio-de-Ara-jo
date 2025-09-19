@@ -20,14 +20,14 @@ export default function Hero() {
         )}
       </div>
       
-      <div className="absolute inset-0 bg-primary/30 md:bg-transparent md:bg-gradient-to-r from-primary/50 to-transparent"></div>
+      <div className="absolute inset-0 bg-primary/50 md:bg-gradient-to-r from-primary/70 to-transparent"></div>
 
       <div className="relative container mx-auto px-4">
-        <div className="max-w-xl text-center md:text-left">
-          <h1 className="font-headline text-4xl md:text-5xl lg:text-6xl font-bold leading-tight drop-shadow-md">
+        <div className="max-w-2xl text-center md:text-left">
+          <h1 className="font-headline text-5xl md:text-6xl lg:text-7xl font-bold leading-tight drop-shadow-md">
             Cuidando da sua mente para você viver melhor.
           </h1>
-          <p className="mt-4 font-body text-lg md:text-xl max-w-lg mx-auto md:mx-0 drop-shadow">
+          <p className="mt-4 font-body text-xl md:text-2xl max-w-lg mx-auto md:mx-0 drop-shadow">
             A neuropsicanálise une conhecimento e acolhimento para ajudar você a superar desafios emocionais, transformar padrões e construir uma vida mais equilibrada.
           </p>
           <a href="#contact">
