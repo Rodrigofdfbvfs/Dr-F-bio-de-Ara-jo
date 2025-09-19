@@ -4,6 +4,7 @@ import Benefits from "@/components/benefits";
 import About from "@/components/about";
 import Testimonials from "@/components/testimonials";
 import Faq from "@/components/faq";
+import Location from "@/components/location";
 import Footer from "@/components/footer";
 
 export default function Home() {
@@ -16,6 +17,7 @@ export default function Home() {
         <About />
         <Testimonials />
         <Faq />
+        <Location />
       </main>
       <Footer />
     </div>
