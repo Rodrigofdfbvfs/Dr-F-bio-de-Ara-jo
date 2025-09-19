@@ -8,9 +8,9 @@
     },
     {
       "id": "doctor-photo",
-      "description": "Dr. Fábio Araújo's office",
-      "imageUrl": "https://i.imgur.com/JgimJOG.jpg",
-      "imageHint": "doctor office"
+      "description": "Foto do Dr. Fábio Araújo",
+      "imageUrl": "https://i.imgur.com/GzSahyB.jpg",
+      "imageHint": "doctor portrait"
     }
   ]
 }
