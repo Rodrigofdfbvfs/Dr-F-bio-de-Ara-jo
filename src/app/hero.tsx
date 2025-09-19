@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { Button } from "@/components/ui/button";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
+import { Send } from "lucide-react";
 
 export default function Hero() {
   const heroImage = PlaceHolderImages.find(p => p.id === 'hero-background');
@@ -21,7 +22,7 @@ export default function Hero() {
 
       <div className="relative z-20 container mx-auto px-6 py-[72px] min-h-[80vh] grid md:grid-cols-[1.1fr,0.9fr] gap-8 items-center">
         <div className="max-w-xl text-center md:text-left">
-            <h1 className="font-headline text-foreground font-bold leading-tight text-[clamp(32px,5vw,56px)] mb-3">
+            <h1 className="font-headline text-foreground font-bold leading-tight text-[clamp(32px,5vw,56px)] mb-3 text-center">
                 Cuidando da sua mente para você viver melhor.
             </h1>
             <p className="text-[#384049] text-center leading-relaxed text-[clamp(16px,1.6vw,18px)] mb-5 max-w-lg mx-auto md:mx-0">
@@ -31,8 +32,9 @@ export default function Hero() {
                 <a href="#contact">
                     <Button
                     size="lg"
-                    className="font-sans font-bold text-lg bg-primary text-primary-foreground transition-all duration-400 hover:bg-primary/90 hover:shadow-contact"
+                    className="font-sans font-bold text-sm bg-primary text-primary-foreground transition-all duration-400 hover:bg-primary/90 hover:shadow-contact w-full max-w-xs mx-auto md:mx-0 py-2 h-auto"
                     >
+                    <Send className="mr-2 h-4 w-4"/>
                     Entrar em contato
                     </Button>
                 </a>
