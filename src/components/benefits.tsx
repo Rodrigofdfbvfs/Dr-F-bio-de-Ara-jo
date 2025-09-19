@@ -46,7 +46,7 @@ export default function Benefits() {
     <section id="benefits" className="w-full py-16 md:py-24 bg-background">
       <div className="container mx-auto px-4">
         <div className="text-center max-w-3xl mx-auto">
-          <h2 className="font-headline text-3xl md:text-4xl font-bold text-foreground mb-12">
+          <h2 className="font-headline text-3xl md:text-4xl font-bold text-primary mb-12">
             No que a neuropsicanálise e a psicotraumatologia podem te ajudar?
           </h2>
         </div>
