@@ -31,7 +31,7 @@ export default function About() {
               </p>
             </div>
             <div className="mt-8 text-center md:text-center w-full">
-                <a href="#contact" className="inline-block">
+                <a href="https://wa.me/5511987654321" target="_blank" rel="noopener noreferrer" className="inline-block">
                     <Button size="lg" className="font-sans font-bold text-lg bg-primary text-primary-foreground transition-all duration-400 hover:bg-primary/90 hover:shadow-contact">
                         Agendar atendimento
                     </Button>
