@@ -22,7 +22,7 @@ export default {
       },
       fontFamily: {
         body: ['Nunito Sans', 'sans-serif'],
-        headline: ['Domine', 'serif'],
+        headline: ['Playfair Display', 'serif'],
         sans: ['Nunito Sans', 'sans-serif'],
       },
       colors: {
