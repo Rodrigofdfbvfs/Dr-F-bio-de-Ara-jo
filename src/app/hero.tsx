@@ -19,7 +19,7 @@ export default function Hero() {
           />
       )}
       
-      <div className="absolute inset-0 bg-primary/90 z-10 md:w-[52%] md:max-w-[560px]"></div>
+      <div className="absolute inset-0 bg-gradient-to-r from-primary/75 via-primary/70 to-transparent z-10 md:w-[52%] md:max-w-[560px]"></div>
 
       <div className="relative z-20 container mx-auto px-6 py-[72px] min-h-[86vh] flex flex-col justify-center items-center md:items-start">
         <div className="max-w-xl text-center md:text-left">
