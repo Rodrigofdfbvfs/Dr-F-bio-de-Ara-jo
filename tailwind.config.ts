@@ -22,7 +22,7 @@ export default {
       },
       fontFamily: {
         body: ['Nunito Sans', 'sans-serif'],
-        headline: ['Cormorant Garamond', 'serif'],
+        headline: ['Brawler', 'serif'],
         sans: ['Nunito Sans', 'sans-serif'],
       },
       colors: {
