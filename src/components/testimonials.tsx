@@ -6,9 +6,8 @@ import {
   CarouselNext,
   CarouselPrevious,
 } from "@/components/ui/carousel";
-import { testimonials } from "@/lib/data";
+import { feedbackImages } from "@/lib/data";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
-import { Star } from "lucide-react";
 import Image from "next/image";
 
 export default function Testimonials() {
@@ -41,21 +40,18 @@ export default function Testimonials() {
           className="w-full max-w-4xl mx-auto"
         >
           <CarouselContent>
-            {testimonials.map((testimonial, index) => (
+            {feedbackImages.map((feedback, index) => (
               <CarouselItem key={index} className="md:basis-1/2 lg:basis-1/3">
                 <div className="p-1 h-full">
-                  <Card className="h-full flex flex-col justify-between shadow-lg bg-card/90 text-card-foreground">
-                    <CardContent className="p-6 flex flex-col justify-between flex-grow">
-                      <div>
-                        <div className="flex gap-1 mb-4 text-accent">
-                          {[...Array(5)].map((_, i) => <Star key={i} fill="currentColor" className="w-5 h-5" />)}
-                        </div>
-                        <p className="text-muted-foreground mb-4 italic">"{testimonial.quote}"</p>
-                      </div>
-                      <div>
-                        <p className="font-bold text-foreground">{testimonial.name}</p>
-                        <p className="text-sm text-muted-foreground">{testimonial.location}</p>
-                      </div>
+                  <Card className="shadow-lg bg-card/90 text-card-foreground overflow-hidden">
+                    <CardContent className="p-0">
+                      <Image
+                        src={feedback.src}
+                        alt={feedback.alt}
+                        width={400}
+                        height={400}
+                        className="aspect-square object-cover w-full h-full"
+                      />
                     </CardContent>
                   </Card>
                 </div>

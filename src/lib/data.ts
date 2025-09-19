@@ -1,23 +1,35 @@
-export const testimonials = [
+export const feedbackImages = [
   {
-    quote: "O Dr. Fábio me ajudou a ver meus desafios por uma nova perspectiva. A abordagem da neuropsicanálise foi transformadora para mim. Sou muito grata.",
-    name: "Juliana S.",
-    location: "São Paulo, SP",
+    src: "https://i.imgur.com/yScKOUp.jpg",
+    alt: "Feedback 1",
   },
   {
-    quote: "Depois de anos lutando com a ansiedade, finalmente encontrei um caminho para o equilíbrio. O acolhimento e o profissionalismo foram essenciais no meu processo.",
-    name: "Marcos P.",
-    location: "Rio de Janeiro, RJ",
+    src: "https://i.imgur.com/gfEKh61.jpg",
+    alt: "Feedback 2",
   },
   {
-    quote: "Consegui ressignificar traumas que eu nem sabia que ainda me afetavam. Recomendo o trabalho do Dr. Fábio para quem busca uma cura profunda.",
-    name: "Ana Carolina V.",
-    location: "Belo Horizonte, MG",
+    src: "https://i.imgur.com/LuWXJng.jpg",
+    alt: "Feedback 3",
   },
-    {
-    quote: "A terapia me deu ferramentas para lidar com o estresse do dia a dia e melhorar meus relacionamentos. Sinto que me conheço muito melhor hoje.",
-    name: "Rafael T.",
-    location: "Online",
+  {
+    src: "https://i.imgur.com/yGlvPQU.jpg",
+    alt: "Feedback 4",
+  },
+  {
+    src: "https://i.imgur.com/o4UEG5L.jpg",
+    alt: "Feedback 5",
+  },
+  {
+    src: "https://i.imgur.com/X00TCbh.jpg",
+    alt: "Feedback 6",
+  },
+  {
+    src: "https://i.imgur.com/VJxTkp3.jpg",
+    alt: "Feedback 7",
+  },
+  {
+    src: "https://i.imgur.com/b6EwWkV.jpg",
+    alt: "Feedback 8",
   },
 ];
 
