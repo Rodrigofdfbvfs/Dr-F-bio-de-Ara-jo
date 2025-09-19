@@ -18,14 +18,15 @@ export default function Hero() {
               data-ai-hint={heroImage.imageHint}
           />
       )}
-      <div className="absolute inset-0 bg-primary/90 z-10"></div>
+      
+      <div className="absolute inset-0 bg-primary/90 z-10 md:w-[52%] md:max-w-[560px] md:bg-primary/90"></div>
 
-      <div className="relative z-20 container mx-auto px-6 py-[72px] min-h-[86vh] flex flex-col justify-center items-center text-center">
-        <div className="max-w-3xl">
+      <div className="relative z-20 container mx-auto px-6 py-[72px] min-h-[86vh] flex flex-col justify-center items-center md:items-start">
+        <div className="max-w-xl text-center md:text-left">
             <h1 className="font-headline text-white font-bold leading-tight text-[clamp(32px,5vw,56px)] mb-4">
                 Cuidando da sua mente para você <span className="text-accent">viver melhor.</span>
             </h1>
-            <p className="font-body text-gray-100 leading-relaxed text-[clamp(16px,2vw,20px)] mb-7 max-w-[55ch] mx-auto">
+            <p className="font-body text-gray-100 leading-relaxed text-[clamp(16px,2vw,20px)] mb-7 max-w-[55ch] mx-auto md:mx-0">
               A neuropsicanálise une conhecimento e acolhimento para ajudar você a superar desafios emocionais, transformar padrões e construir uma vida mais equilibrada.
             </p>
             <a href="#contact">
