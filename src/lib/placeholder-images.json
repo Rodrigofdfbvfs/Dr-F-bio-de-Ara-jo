@@ -11,6 +11,12 @@
       "description": "Foto do Dr. Fábio Araújo",
       "imageUrl": "https://i.imgur.com/GzSahyB.jpg",
       "imageHint": "doctor portrait"
+    },
+    {
+      "id": "testimonials-background",
+      "description": "Abstract background for testimonials section",
+      "imageUrl": "https://i.imgur.com/rT6jb5S.jpg",
+      "imageHint": "abstract texture"
     }
   ]
 }
