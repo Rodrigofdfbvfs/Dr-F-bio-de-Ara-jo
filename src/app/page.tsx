@@ -1,7 +1,6 @@
 import Hero from "@/app/hero";
 import Explanation from "@/components/explanation";
 import Benefits from "@/components/benefits";
-import AiSuggester from "@/components/ai-suggester";
 import About from "@/components/about";
 import Testimonials from "@/components/testimonials";
 import Faq from "@/components/faq";
@@ -15,7 +14,6 @@ export default function Home() {
         <Hero />
         <Explanation />
         <Benefits />
-        <AiSuggester />
         <About />
         <Testimonials />
         <Faq />
