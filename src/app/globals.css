@@ -12,9 +12,9 @@
     --popover-foreground: 198 28% 26%;
     --primary: 196 23% 44%; /* --c-pri: #587e8b */
     --primary-foreground: 0 0% 100%;
-    --secondary: 196 71% 92%; /* --c-ice: #e0f1f8 */
+    --secondary: 196 71% 96%; /* lighter --c-ice: #f0f8fb */
     --secondary-foreground: 198 28% 26%;
-    --muted: 196 71% 92%;
+    --muted: 196 71% 96%;
     --muted-foreground: 215 6% 45%;
     --accent: 196 44% 83%; /* --c-ice2: #c0dee9 */
     --accent-foreground: 198 28% 26%;
