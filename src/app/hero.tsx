@@ -23,10 +23,10 @@ export default function Hero() {
 
       <div className="relative z-20 container mx-auto px-6 py-[72px] min-h-[86vh] flex flex-col justify-center items-center md:items-start">
         <div className="max-w-md text-center md:text-left">
-            <h1 className="font-headline text-white font-bold leading-tight text-[clamp(32px,5vw,56px)] mb-4">
+            <h1 className="font-headline text-white font-bold leading-tight text-[clamp(40px,5vw,56px)] mb-4">
                 Cuidando da sua mente para você<br /> <span className="text-accent">viver melhor.</span>
             </h1>
-            <p className="font-body text-gray-100 leading-relaxed text-[clamp(16px,2vw,20px)] mb-7 max-w-[55ch] mx-auto md:mx-0">
+            <p className="font-body text-gray-100 leading-relaxed text-[clamp(16px,2vw,20px)] mb-10 max-w-[55ch] mx-auto md:mx-0">
               A neuropsicanálise une conhecimento e acolhimento para ajudar você a superar desafios emocionais, transformar padrões e construir uma vida mais equilibrada.
             </p>
             <a href="#contact">
