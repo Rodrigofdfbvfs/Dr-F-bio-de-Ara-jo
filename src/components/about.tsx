@@ -8,7 +8,7 @@ export default function About() {
   return (
     <section id="about" className="w-full py-16 md:py-24 bg-secondary">
       <div className="container mx-auto px-4">
-        <div className="text-center mb-12">
+        <div className="text-center md:text-right mb-12">
             <h2 className="font-headline text-3xl md:text-4xl font-bold text-foreground">
               Sobre o Doutor
             </h2>
