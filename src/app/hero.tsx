@@ -20,7 +20,7 @@ export default function Hero() {
         )}
       <div className="absolute inset-0 bg-gradient-to-r from-white/70 via-white/50 to-transparent z-10 pointer-events-none"></div>
 
-      <div className="relative z-20 container mx-auto px-6 py-[72px] min-h-[80vh] grid md:grid-cols-[1.1fr,0.9fr] gap-8 items-center">
+      <div className="relative z-20 container mx-auto px-6 py-[72px] min-h-[60vh] grid md:grid-cols-[1.1fr,0.9fr] gap-8 items-center">
         <div className="max-w-xl text-center">
             <h1 className="font-headline text-foreground font-bold leading-tight text-[clamp(36px,5.5vw,64px)] mb-3 text-center">
                 Cuidando da sua mente para você viver melhor.
