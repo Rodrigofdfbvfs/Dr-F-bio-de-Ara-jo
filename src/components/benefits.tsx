@@ -11,33 +11,33 @@ interface Benefit {
 const benefitsList: Benefit[] = [
   {
     icon: HeartHandshake,
-    title: "Superar traumas e bloqueios",
-    description: "Identificar feridas do passado e ressignificá-las.",
+    title: "Superar traumas e bloqueios emocionais",
+    description: "Você vai aprender a identificar feridas do passado que ainda influenciam sua vida hoje e a ressignificá-las, abrindo espaço para novas experiências.",
   },
   {
     icon: UsersRound,
-    title: "Melhorar relacionamentos",
-    description: "Desenvolver segurança e conexão saudável.",
+    title: "Melhorar relacionamentos e autoconfiança",
+    description: "Ao compreender seus padrões emocionais, você desenvolve mais segurança em si mesmo e melhora sua forma de se conectar com os outros.",
   },
   {
     icon: BrainCircuit,
     title: "Aumentar clareza mental e foco",
-    description: "Reduzir confusão interna e organizar pensamentos.",
+    description: "Técnicas que ajudam a reduzir a confusão interna, organizar pensamentos e tomar decisões com mais tranquilidade e objetividade.",
   },
   {
     icon: RefreshCw,
-    title: "Romper padrões repetitivos",
-    description: "Mudar reações e criar novos caminhos de sofrimento.",
+    title: "Romper padrões repetitivos de sofrimento",
+    description: "Entender por que certas situações sempre se repetem e aprender a mudar a forma de reagir a elas, criando novos caminhos de vida.",
   },
   {
     icon: Sparkles,
     title: "Resgatar autoestima e bem-estar",
-    description: "Recuperar confiança e valorizar quem você é.",
+    description: "Recuperar a confiança em si, valorizando quem você é e construindo uma relação mais saudável consigo mesmo.",
   },
   {
     icon: Scale,
-    title: "Desenvolver equilíbrio emocional",
-    description: "Aprender a lidar com ansiedade e pressões do dia a dia.",
+    title: "Desenvolver equilíbrio emocional para viver de forma mais leve",
+    description: "Você vai aprender a lidar melhor com ansiedade, frustrações e pressões do dia a dia, encontrando serenidade para viver com mais qualidade.",
   },
 ];
 
