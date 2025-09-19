@@ -24,7 +24,7 @@ export default function Hero() {
                 Cuidando da sua<br />mente para você<br /><span className="text-white font-extrabold">viver melhor.</span>
             </h1>
             <p className="font-body text-gray-100 leading-relaxed text-[clamp(16px,2vw,20px)] mb-10 max-w-[55ch] mx-auto md:mx-0 drop-shadow-md">
-              A neuropsicanálise une conhecimento e acolhimento para ajudar você a superar desafios emocionais, transformar padrões e construir uma vida mais equilibrada.
+              A neuropsicanálise une conhecimento e acolhimento para ajudar você a superar desafios emocionais,<br />transformar padrões e construir uma vida mais equilibrada.
             </p>
             <a href="https://wa.me/5511987654321" target="_blank" rel="noopener noreferrer">
                 <Button
