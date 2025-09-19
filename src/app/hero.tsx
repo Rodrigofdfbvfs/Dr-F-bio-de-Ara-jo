@@ -31,7 +31,7 @@ export default function Hero() {
             <a href="#contact">
                 <Button
                     size="lg"
-                    className="font-sans font-bold text-base bg-white text-primary transition-all duration-300 hover:bg-white/90 hover:shadow-contact hover:-translate-y-0.5 h-auto px-6 py-3.5 rounded-xl"
+                    className="font-sans font-bold text-base bg-white text-foreground transition-all duration-300 hover:bg-white/90 hover:shadow-contact hover:-translate-y-0.5 h-auto px-6 py-3.5 rounded-xl"
                 >
                     <span className="mr-2">✦</span>
                     Entrar em contato
