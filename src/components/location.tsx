@@ -1,3 +1,7 @@
+import { Button } from "@/components/ui/button";
+import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { MapPin } from "lucide-react";
+
 export default function Location() {
   return (
     <section id="location" className="w-full py-16 md:py-24 bg-secondary">
@@ -7,18 +11,35 @@ export default function Location() {
             Onde Atendo
           </h2>
         </div>
-        <div className="max-w-5xl mx-auto">
-          <div className="aspect-w-16 aspect-h-9 rounded-lg overflow-hidden shadow-lg">
-            <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.145693489246!2d-46.656534584406!3d-23.56309946763435!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce59c8da0aa315%3A0xd59f9431f2c9776a!2sAv.%20Paulista%2C%20S%C3%A3o%20Paulo%20-%20SP%2C%20Brazil!5e0!3m2!1sen!2sus!4v1689269923383!5m2!1sen!2sus"
-              width="100%"
-              height="450"
-              style={{ border: 0 }}
-              allowFullScreen={true}
-              loading="lazy"
-              referrerPolicy="no-referrer-when-downgrade"
-            ></iframe>
-          </div>
+        <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+          <Card className="bg-background shadow-lg rounded-lg overflow-hidden">
+            <CardHeader>
+              <CardTitle className="font-headline text-2xl text-foreground text-center">Unidade 1 - Clínica Ressegnifique</CardTitle>
+            </CardHeader>
+            <CardContent className="text-center">
+              <p className="text-muted-foreground mb-4">Rua Margarida Cortona 769, Canaã, Sete Lagoas MG.</p>
+              <Button asChild className="btn-3d px-6 py-3 h-auto">
+                <a href="https://www.google.com/maps/search/?api=1&query=Rua+Margarida+Cortona+769+Canaã+Sete+Lagoas+MG" target="_blank" rel="noopener noreferrer">
+                  <MapPin className="mr-2 h-5 w-5" />
+                  Ver no mapa
+                </a>
+              </Button>
+            </CardContent>
+          </Card>
+          <Card className="bg-background shadow-lg rounded-lg overflow-hidden">
+            <CardHeader>
+              <CardTitle className="font-headline text-2xl text-foreground text-center">Unidade 2</CardTitle>
+            </CardHeader>
+            <CardContent className="text-center">
+              <p className="text-muted-foreground mb-4">Travessa Amaral Gurgel 33, Canadá, Sete Lagoas MG.</p>
+              <Button asChild className="btn-3d px-6 py-3 h-auto">
+                <a href="https://www.google.com/maps/search/?api=1&query=Travessa+Amaral+Gurgel+33+Canadá+Sete+Lagoas+MG" target="_blank" rel="noopener noreferrer">
+                  <MapPin className="mr-2 h-5 w-5" />
+                  Ver no mapa
+                </a>
+              </Button>
+            </CardContent>
+          </Card>
         </div>
       </div>
     </section>
