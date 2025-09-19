@@ -72,7 +72,7 @@ export default {
         sm: 'calc(var(--radius) - 4px)',
       },
       boxShadow: {
-        'contact': '7px 5px 56px -14px hsl(var(--accent))',
+        'contact': '7px 5px 56px -14px rgba(255,255,255,0.9)',
       },
       keyframes: {
         'accordion-down': {
