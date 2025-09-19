@@ -6,7 +6,7 @@ export default function Hero() {
   const heroImage = PlaceHolderImages.find(p => p.id === 'hero-background');
   
   return (
-    <section className="relative h-[80vh] min-h-[500px] w-full flex items-center justify-center text-white">
+    <section className="relative h-[80vh] min-h-[500px] w-full flex items-center justify-center text-foreground">
       <div className="absolute inset-0">
         {heroImage && (
           <Image
@@ -20,14 +20,14 @@ export default function Hero() {
         )}
       </div>
       
-      <div className="absolute inset-0 bg-black/10"></div>
+      <div className="absolute inset-0 bg-gradient-to-r from-white/80 via-white/50 to-transparent"></div>
 
       <div className="relative container mx-auto px-4">
         <div className="max-w-2xl text-center md:text-left">
-          <h1 className="font-headline text-5xl md:text-6xl lg:text-7xl font-bold leading-tight drop-shadow-md">
-            Cuidando da sua mente <br /> para você <span className="text-white drop-shadow-lg">viver melhor.</span>
+          <h1 className="font-headline text-5xl md:text-6xl lg:text-7xl font-bold leading-tight">
+            Cuidando da sua mente <br /> para você <span className="text-primary drop-shadow-sm">viver melhor.</span>
           </h1>
-          <p className="mt-4 font-body text-xl md:text-2xl max-w-lg mx-auto md:mx-0 drop-shadow">
+          <p className="mt-4 font-body text-xl md:text-2xl max-w-lg mx-auto md:mx-0">
             A neuropsicanálise une conhecimento e acolhimento para ajudar você a superar desafios emocionais, transformar padrões e construir uma vida mais equilibrada.
           </p>
           <a href="#contact">
