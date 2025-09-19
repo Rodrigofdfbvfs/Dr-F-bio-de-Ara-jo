@@ -21,18 +21,18 @@ export default function Hero() {
       <div className="absolute inset-0 bg-gradient-to-r from-white/80 via-white/70 to-transparent z-10 pointer-events-none"></div>
 
       <div className="relative z-20 container mx-auto px-6 py-[72px] min-h-[80vh] grid md:grid-cols-[1.1fr,0.9fr] gap-8 items-center">
-        <div className="max-w-xl text-center md:text-left">
+        <div className="max-w-xl text-center">
             <h1 className="font-headline text-foreground font-bold leading-tight text-[clamp(36px,5.5vw,64px)] mb-3 text-center">
                 Cuidando da sua mente para você viver melhor.
             </h1>
-            <p className="text-[#384049] text-center leading-relaxed text-[clamp(16px,1.6vw,18px)] mb-5 max-w-lg mx-auto md:mx-0">
+            <p className="text-[#384049] text-center leading-relaxed text-[clamp(16px,1.6vw,18px)] mb-5 max-w-lg mx-auto">
                 A neuropsicanálise une conhecimento e acolhimento para ajudar você a superar desafios emocionais, transformar padrões e construir uma vida mais equilibrada.
             </p>
-            <div className="text-center md:text-left">
+            <div className="text-center">
                 <a href="#contact">
                     <Button
                     size="lg"
-                    className="font-sans font-bold text-sm bg-primary text-primary-foreground transition-all duration-400 hover:bg-primary/90 hover:shadow-contact w-full max-w-xs mx-auto md:mx-0 py-2 h-auto"
+                    className="font-sans font-bold text-sm bg-primary text-primary-foreground transition-all duration-400 hover:bg-primary/90 hover:shadow-contact w-full max-w-xs mx-auto py-2 h-auto"
                     >
                     <Send className="mr-2 h-4 w-4"/>
                     Entrar em contato
