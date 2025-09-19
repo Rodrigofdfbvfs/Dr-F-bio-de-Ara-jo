@@ -23,7 +23,7 @@ export default function About() {
           </div>
           <div className="flex flex-col items-center md:items-center">
             <h2 className="font-headline text-3xl md:text-4xl font-bold text-foreground mb-6 text-center w-full">
-              Sobre o Doutor
+              Sobre mim
             </h2>
             <div className="space-y-4 text-muted-foreground text-lg leading-relaxed text-center">
               <p>
