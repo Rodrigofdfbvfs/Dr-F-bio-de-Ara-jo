@@ -27,16 +27,18 @@ export default function About() {
             )}
           </div>
           <div className="text-center md:text-left">
-            <div className="space-y-4 text-muted-foreground text-lg leading-relaxed">
+            <div className="space-y-4 text-muted-foreground text-lg leading-relaxed text-center md:text-left">
               <p>
                 Sou Fábio Araújo, neuropsicanalista e psicotraumatologista. Minha missão é oferecer um atendimento acolhedor e individualizado, ajudando pessoas a superar desafios emocionais, compreender suas dores e reencontrar equilíbrio. Com uma abordagem que une a profundidade da psicanálise e os avanços da neurociência, busco criar um espaço seguro para que cada pessoa possa explorar sua história, ressignificar traumas e construir uma vida com mais sentido e bem-estar.
               </p>
             </div>
-            <a href="#contact" className="inline-block mt-8">
-                <Button size="lg" className="font-sans font-bold text-lg bg-primary text-primary-foreground transition-all duration-400 hover:bg-primary/90 hover:shadow-contact">
-                    Agendar atendimento
-                </Button>
-            </a>
+            <div className="mt-8 text-center md:text-left">
+                <a href="#contact" className="inline-block">
+                    <Button size="lg" className="font-sans font-bold text-lg bg-primary text-primary-foreground transition-all duration-400 hover:bg-primary/90 hover:shadow-contact">
+                        Agendar atendimento
+                    </Button>
+                </a>
+            </div>
           </div>
         </div>
       </div>
