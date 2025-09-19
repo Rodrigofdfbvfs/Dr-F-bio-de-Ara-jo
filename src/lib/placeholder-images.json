@@ -1,3 +1,16 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-background",
+      "description": "Abstract background image for the hero section",
+      "imageUrl": "https://picsum.photos/seed/mindhero/1920/1080",
+      "imageHint": "calm abstract"
+    },
+    {
+      "id": "doctor-photo",
+      "description": "Professional headshot of Dr. Fábio Araújo",
+      "imageUrl": "https://picsum.photos/seed/drfabio/500/500",
+      "imageHint": "professional headshot man"
+    }
+  ]
 }

@@ -1,0 +1,71 @@
+import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { HeartHandshake, UsersRound, BrainCircuit, RefreshCw, Sparkles, Scale } from "lucide-react";
+import type { LucideIcon } from "lucide-react";
+
+interface Benefit {
+  icon: LucideIcon;
+  title: string;
+  description: string;
+}
+
+const benefitsList: Benefit[] = [
+  {
+    icon: HeartHandshake,
+    title: "Superar traumas e bloqueios",
+    description: "Identificar feridas do passado e ressignificá-las.",
+  },
+  {
+    icon: UsersRound,
+    title: "Melhorar relacionamentos",
+    description: "Desenvolver segurança e conexão saudável.",
+  },
+  {
+    icon: BrainCircuit,
+    title: "Aumentar clareza mental e foco",
+    description: "Reduzir confusão interna e organizar pensamentos.",
+  },
+  {
+    icon: RefreshCw,
+    title: "Romper padrões repetitivos",
+    description: "Mudar reações e criar novos caminhos de sofrimento.",
+  },
+  {
+    icon: Sparkles,
+    title: "Resgatar autoestima e bem-estar",
+    description: "Recuperar confiança e valorizar quem você é.",
+  },
+  {
+    icon: Scale,
+    title: "Desenvolver equilíbrio emocional",
+    description: "Aprender a lidar com ansiedade e pressões do dia a dia.",
+  },
+];
+
+export default function Benefits() {
+  return (
+    <section id="benefits" className="w-full py-16 md:py-24 bg-background">
+      <div className="container mx-auto px-4">
+        <div className="text-center max-w-3xl mx-auto">
+          <h2 className="font-headline text-3xl md:text-4xl font-bold text-foreground mb-12">
+            No que a neuropsicanálise e a psicotraumatologia podem te ajudar?
+          </h2>
+        </div>
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          {benefitsList.map((benefit, index) => (
+            <Card key={index} className="bg-card border-2 border-transparent hover:border-primary hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 group">
+              <CardHeader className="flex flex-col items-center text-center">
+                <div className="p-4 bg-secondary rounded-full mb-4">
+                  <benefit.icon className="h-8 w-8 text-primary" />
+                </div>
+                <CardTitle className="font-headline text-xl text-foreground">{benefit.title}</CardTitle>
+              </CardHeader>
+              <CardContent>
+                <p className="text-center text-muted-foreground">{benefit.description}</p>
+              </CardContent>
+            </Card>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
