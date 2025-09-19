@@ -6,7 +6,7 @@ export default function About() {
   const doctorImage = PlaceHolderImages.find(p => p.id === 'doctor-photo');
 
   return (
-    <section id="about" className="w-full py-16 md:py-24 bg-background">
+    <section id="about" className="w-full py-16 md:py-24 bg-secondary">
       <div className="container mx-auto px-4">
         <div className="grid md:grid-cols-2 gap-12 items-center">
           <div className="w-full max-w-sm mx-auto">
