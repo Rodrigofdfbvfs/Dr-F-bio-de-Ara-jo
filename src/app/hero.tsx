@@ -1,7 +1,6 @@
 import Image from "next/image";
 import { Button } from "@/components/ui/button";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
-import { Send } from "lucide-react";
 
 export default function Hero() {
   const heroImage = PlaceHolderImages.find(p => p.id === 'hero-background');
@@ -34,7 +33,7 @@ export default function Hero() {
                     size="lg"
                     className="font-sans font-bold text-base bg-white text-primary transition-all duration-300 hover:bg-white/90 hover:shadow-contact hover:-translate-y-0.5 h-auto px-6 py-3.5 rounded-xl"
                 >
-                    <Send className="mr-2 h-4 w-4"/>
+                    <span className="mr-2">✦</span>
                     Entrar em contato
                 </Button>
             </a>
