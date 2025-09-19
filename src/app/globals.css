@@ -5,19 +5,19 @@
 @layer base {
   :root {
     --background: 0 0% 100%;
-    --foreground: 215 10% 19%; /* --c-dark: #25282d */
+    --foreground: 198 28% 26%; /* #2f4a55 */
     --card: 0 0% 100%;
-    --card-foreground: 215 10% 19%;
+    --card-foreground: 198 28% 26%;
     --popover: 0 0% 100%;
-    --popover-foreground: 215 10% 19%;
+    --popover-foreground: 198 28% 26%;
     --primary: 196 23% 44%; /* --c-pri: #587e8b */
     --primary-foreground: 0 0% 100%;
     --secondary: 196 71% 92%; /* --c-ice: #e0f1f8 */
-    --secondary-foreground: 215 10% 19%;
+    --secondary-foreground: 198 28% 26%;
     --muted: 196 71% 92%;
     --muted-foreground: 215 6% 45%;
     --accent: 196 44% 83%; /* --c-ice2: #c0dee9 */
-    --accent-foreground: 215 10% 19%;
+    --accent-foreground: 198 28% 26%;
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 98%;
     --border: 196 23% 88%;
