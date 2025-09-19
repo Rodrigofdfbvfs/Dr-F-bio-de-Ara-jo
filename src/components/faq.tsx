@@ -22,7 +22,7 @@ export default function Faq() {
                 <AccordionTrigger className="text-left font-sans font-semibold text-lg hover:no-underline">
                   {faq.question}
                 </AccordionTrigger>
-                <AccordionContent className="text-muted-foreground text-base leading-relaxed text-justify">
+                <AccordionContent className="text-muted-foreground text-base leading-relaxed text-left">
                   {faq.answer}
                 </AccordionContent>
               </AccordionItem>

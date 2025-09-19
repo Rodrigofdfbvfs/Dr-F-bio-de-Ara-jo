@@ -6,7 +6,7 @@ export default function Explanation() {
           <h2 className="font-headline text-3xl md:text-4xl font-bold text-foreground mb-6">
             O que é neuropsicanálise e psicotraumatologia?
           </h2>
-          <div className="space-y-6 text-muted-foreground text-lg leading-relaxed text-justify">
+          <div className="space-y-6 text-muted-foreground text-lg leading-relaxed text-left">
             <p>
               A neuropsicanálise une psicanálise e neurociência para entender como mente e cérebro se conectam nas nossas emoções e comportamentos. A psicotraumatologia foca nos efeitos dos traumas emocionais, ajudando a identificar e tratar marcas do passado que ainda afetam sua vida hoje. Juntas, essas abordagens oferecem um caminho de compreensão, cura e equilíbrio emocional.
             </p>

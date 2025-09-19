@@ -27,7 +27,7 @@ export default function Hero() {
           <h1 className="font-headline text-5xl md:text-6xl lg:text-7xl font-bold leading-tight drop-shadow-md">
             Cuidando da sua mente para você viver melhor.
           </h1>
-          <p className="mt-4 font-body text-xl md:text-2xl max-w-lg mx-auto md:mx-0 drop-shadow md:text-left text-gray-800">
+          <p className="mt-4 font-body text-xl md:text-2xl max-w-lg mx-auto md:mx-0 drop-shadow md:text-left text-gray-800 leading-relaxed">
             A neuropsicanálise une conhecimento e acolhimento para ajudar você a superar desafios emocionais, transformar padrões e construir uma vida mais equilibrada.
           </p>
           <a href="#contact">
