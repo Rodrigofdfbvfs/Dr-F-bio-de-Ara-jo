@@ -8,7 +8,7 @@ export default function Location() {
       <div className="container mx-auto px-4">
         <div className="text-center max-w-3xl mx-auto">
           <h2 className="font-headline text-3xl md:text-4xl font-bold text-foreground mb-12">
-            Onde Atendo
+            Atendo nos seguintes endereços;
           </h2>
         </div>
         <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
