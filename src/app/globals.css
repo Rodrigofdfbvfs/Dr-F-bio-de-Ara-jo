@@ -103,6 +103,7 @@
 .card-animated-hover {
   background: rgba(255, 255, 255, 0.1);
   overflow: hidden;
+  transition: color 0.3s ease, border 0.3s ease;
 }
 
 .card-animated-hover::before {
@@ -122,6 +123,10 @@
   top: 50%;
   left: 50%;
   transform: translate(-45%, -45%) rotate(45deg);
+}
+
+.card-animated-hover:hover {
+  border-color: transparent;
 }
 
 .card-animated-hover * {
