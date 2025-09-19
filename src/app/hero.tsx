@@ -18,7 +18,7 @@ export default function Hero() {
                 data-ai-hint={heroImage.imageHint}
             />
         )}
-      <div className="absolute inset-0 bg-gradient-to-r from-white/80 via-white/70 to-transparent z-10 pointer-events-none"></div>
+      <div className="absolute inset-0 bg-gradient-to-r from-white/70 via-white/50 to-transparent z-10 pointer-events-none"></div>
 
       <div className="relative z-20 container mx-auto px-6 py-[72px] min-h-[80vh] grid md:grid-cols-[1.1fr,0.9fr] gap-8 items-center">
         <div className="max-w-xl text-center">
