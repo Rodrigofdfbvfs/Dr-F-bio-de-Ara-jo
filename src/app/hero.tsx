@@ -6,39 +6,39 @@ export default function Hero() {
   const heroImage = PlaceHolderImages.find(p => p.id === 'hero-background');
   
   return (
-    <section className="relative h-[80vh] min-h-[500px] w-full flex items-center justify-center text-foreground">
-      <div className="absolute inset-0">
+    <section className="relative overflow-hidden bg-white">
         {heroImage && (
-          <Image
-            src={heroImage.imageUrl}
-            alt={heroImage.description}
-            fill
-            className="object-cover"
-            priority
-            data-ai-hint={heroImage.imageHint}
-          />
+            <Image
+                src={heroImage.imageUrl}
+                alt={heroImage.description}
+                fill
+                className="object-cover"
+                priority
+                data-ai-hint={heroImage.imageHint}
+            />
         )}
-      </div>
-      
-      <div className="absolute inset-0 bg-gradient-to-r from-white/80 to-transparent"></div>
+      <div className="absolute inset-0 bg-gradient-to-r from-white/80 via-white/70 to-transparent z-10 pointer-events-none"></div>
 
-      <div className="container mx-auto px-4 w-full">
-        <div className="max-w-2xl text-center md:text-left">
-          <h1 className="font-headline text-5xl md:text-6xl lg:text-7xl font-bold leading-tight">
-            Cuidando <br /> da sua mente <br /> para você <br /> <span className="text-primary drop-shadow-sm">viver melhor.</span>
-          </h1>
-          <p className="mt-4 font-body text-xl md:text-2xl max-w-lg mx-auto md:mx-0 text-gray-800">
-            A neuropsicanálise une conhecimento e acolhimento para ajudar você a superar desafios emocionais, transformar padrões e construir uma vida mais equilibrada.
-          </p>
-          <a href="#contact">
-            <Button
-              size="lg"
-              className="mt-8 font-sans font-bold text-lg bg-primary text-primary-foreground transition-all duration-400 hover:bg-primary/90 hover:shadow-contact"
-            >
-              Entrar em contato
-            </Button>
-          </a>
+      <div className="relative z-20 container mx-auto px-6 py-[72px] min-h-[80vh] grid md:grid-cols-[1.1fr,0.9fr] gap-8 items-center">
+        <div className="max-w-xl">
+            <h1 className="font-headline text-foreground font-bold leading-tight text-[clamp(28px,4vw,48px)] mb-3">
+                Cuidando da sua mente para você viver melhor.
+            </h1>
+            <p className="text-[#384049] leading-relaxed text-[clamp(16px,1.6vw,18px)] mb-5 max-w-lg">
+                A neuropsicanálise une conhecimento e acolhimento para ajudar você a superar desafios emocionais, transformar padrões e construir uma vida mais equilibrada.
+            </p>
+            <a href="#contact">
+                <Button
+                size="lg"
+                className="font-sans font-bold text-lg bg-primary text-primary-foreground transition-all duration-400 hover:bg-primary/90 hover:shadow-contact"
+                >
+                Entrar em contato
+                </Button>
+            </a>
         </div>
+        
+        {/* This div is a placeholder for the right side of the grid, as in the user's example */}
+        <div aria-hidden="true"></div>
       </div>
     </section>
   );
