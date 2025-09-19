@@ -25,7 +25,7 @@ export default function Hero() {
 
       <div className="relative z-20 container mx-auto px-6 py-[72px] min-h-[86vh] grid lg:grid-cols-[1.1fr,0.9fr] gap-8 items-center">
         <div className="max-w-xl text-center lg:text-left flex flex-col items-center lg:items-start">
-            <h1 className="font-headline text-foreground font-extrabold leading-tight text-[clamp(28px,4vw,52px)] max-w-[14ch] mb-3">
+            <h1 className="font-headline text-foreground font-extrabold leading-tight text-[clamp(36px,4vw,52px)] max-w-[14ch] mb-3">
                 Cuidando da sua mente para você viver melhor.
             </h1>
             <div className="font-headline text-[#384049] leading-relaxed text-[clamp(16px,1.4vw,18px)] mb-5 max-w-[40ch]">
