@@ -3,7 +3,7 @@ export default function Explanation() {
     <section id="explanation" className="w-full py-16 md:py-24 bg-secondary">
       <div className="container mx-auto px-4">
         <div className="max-w-3xl mx-auto text-center">
-          <h2 className="font-headline text-3xl md:text-4xl font-bold text-foreground mb-6">
+          <h2 className="font-headline text-4xl md:text-5xl font-bold text-foreground mb-6">
             O que é neuropsicanálise e psicotraumatologia?
           </h2>
           <div className="space-y-6 text-muted-foreground text-lg leading-relaxed text-center md:text-left">
