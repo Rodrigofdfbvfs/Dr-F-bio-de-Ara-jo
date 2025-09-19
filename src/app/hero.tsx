@@ -7,33 +7,35 @@ export default function Hero() {
   const heroImage = PlaceHolderImages.find(p => p.id === 'hero-background');
   
   return (
-    <section className="relative overflow-hidden bg-white">
+    <section className="relative overflow-hidden bg-white min-h-[86vh]">
         {heroImage && (
             <Image
                 src={heroImage.imageUrl}
                 alt={heroImage.description}
                 fill
-                className="object-cover"
+                className="object-cover object-center lg:object-[right_center]"
                 priority
                 data-ai-hint={heroImage.imageHint}
             />
         )}
-      <div className="absolute inset-0 bg-gradient-to-r from-white/80 via-white/60 to-60% to-transparent z-10 pointer-events-none"></div>
+      <div className="absolute inset-0 lg:w-[min(560px,52%)] 
+                      bg-gradient-to-t from-white/0 via-white/70 to-white/90 
+                      lg:bg-gradient-to-r lg:from-white/90 lg:via-white/80 lg:to-transparent 
+                      z-10 pointer-events-none"></div>
 
-      <div className="relative z-20 container mx-auto px-6 py-[72px] min-h-[60vh] grid md:grid-cols-[1.1fr,0.9fr] gap-8 items-center">
-        <div className="max-w-xl text-center md:text-left">
-            <h1 className="font-headline text-foreground font-bold leading-tight text-[clamp(40px,5.5vw,68px)] mb-3 text-center md:text-left">
+      <div className="relative z-20 container mx-auto px-6 py-[72px] min-h-[86vh] grid lg:grid-cols-[1.1fr,0.9fr] gap-8 items-center">
+        <div className="max-w-xl text-center lg:text-left flex flex-col items-center lg:items-start">
+            <h1 className="font-headline text-foreground font-extrabold leading-tight text-[clamp(28px,4vw,52px)] max-w-[18ch] mb-3">
                 Cuidando da sua mente para você viver melhor.
             </h1>
-            <div className="text-[#384049] text-center md:text-left leading-relaxed text-[clamp(16px,1.6vw,18px)] mb-5 max-w-lg mx-auto md:mx-0">
-              <p className="mb-2">A neuropsicanálise une conhecimento e acolhimento para ajudar você a superar desafios emocionais e transformar padrões.</p>
-              <p>Nosso objetivo é construir uma vida mais equilibrada e com mais sentido para você.</p>
+            <div className="font-headline text-[#384049] leading-relaxed text-[clamp(16px,1.4vw,18px)] mb-5 max-w-[50ch]">
+              <p>A neuropsicanálise une conhecimento e acolhimento para ajudar você a superar desafios emocionais, transformar padrões e construir uma vida mais equilibrada.</p>
             </div>
-            <div className="text-center md:text-left">
+            <div className="text-center lg:text-left">
                 <a href="#contact">
                     <Button
                     size="lg"
-                    className="font-sans font-bold text-sm bg-primary text-primary-foreground transition-all duration-400 hover:bg-primary/90 hover:shadow-contact w-full max-w-xs mx-auto md:mx-0 py-2 h-auto"
+                    className="font-sans font-bold text-base bg-primary text-primary-foreground transition-all duration-400 hover:bg-primary/90 hover:shadow-contact h-auto px-[22px] py-[14px] rounded-xl"
                     >
                     <Send className="mr-2 h-4 w-4"/>
                     Entrar em contato
@@ -42,8 +44,7 @@ export default function Hero() {
             </div>
         </div>
         
-        {/* This div is a placeholder for the right side of the grid, as in the user's example */}
-        <div aria-hidden="true"></div>
+        <div aria-hidden="true" className="hidden lg:block"></div>
       </div>
     </section>
   );
