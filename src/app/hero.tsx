@@ -21,20 +21,22 @@ export default function Hero() {
 
       <div className="relative z-20 container mx-auto px-6 py-[72px] min-h-[80vh] grid md:grid-cols-[1.1fr,0.9fr] gap-8 items-center">
         <div className="max-w-xl">
-            <h1 className="font-headline text-foreground font-bold leading-tight text-[clamp(28px,4vw,48px)] mb-3">
+            <h1 className="font-headline text-foreground font-bold leading-tight text-[clamp(32px,5vw,56px)] mb-3">
                 Cuidando da sua mente para você viver melhor.
             </h1>
-            <p className="text-[#384049] leading-relaxed text-[clamp(16px,1.6vw,18px)] mb-5 max-w-lg">
+            <p className="text-[#384049] text-center leading-relaxed text-[clamp(16px,1.6vw,18px)] mb-5 max-w-lg mx-auto md:mx-0 md:text-left">
                 A neuropsicanálise une conhecimento e acolhimento para ajudar você a superar desafios emocionais, transformar padrões e construir uma vida mais equilibrada.
             </p>
-            <a href="#contact">
-                <Button
-                size="lg"
-                className="font-sans font-bold text-lg bg-primary text-primary-foreground transition-all duration-400 hover:bg-primary/90 hover:shadow-contact"
-                >
-                Entrar em contato
-                </Button>
-            </a>
+            <div className="text-center md:text-left">
+                <a href="#contact">
+                    <Button
+                    size="lg"
+                    className="font-sans font-bold text-lg bg-primary text-primary-foreground transition-all duration-400 hover:bg-primary/90 hover:shadow-contact"
+                    >
+                    Entrar em contato
+                    </Button>
+                </a>
+            </div>
         </div>
         
         {/* This div is a placeholder for the right side of the grid, as in the user's example */}
