@@ -8,9 +8,9 @@
     },
     {
       "id": "doctor-photo",
-      "description": "Professional headshot of Dr. Fábio Araújo",
-      "imageUrl": "https://picsum.photos/seed/drfabio/500/500",
-      "imageHint": "professional headshot man"
+      "description": "Dr. Fábio Araújo's office",
+      "imageUrl": "https://i.imgur.com/JgimJOG.jpg",
+      "imageHint": "doctor office"
     }
   ]
 }
