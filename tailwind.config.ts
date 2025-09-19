@@ -18,7 +18,7 @@ export default {
     extend: {
       fontFamily: {
         body: ['Noto Serif', 'serif'],
-        headline: ['Merriweather', 'serif'],
+        headline: ['Playfair Display', 'serif'],
         sans: ['Montserrat', 'sans-serif'],
       },
       colors: {
