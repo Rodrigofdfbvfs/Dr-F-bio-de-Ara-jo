@@ -20,17 +20,20 @@ export default function Testimonials() {
   );
   const isMobile = useIsMobile();
 
-  const plugins = React.useMemo(
-    () => [
-      Autoplay({
-        delay: 3000,
-        stopOnInteraction: true,
-        stopOnMouseEnter: true,
-        active: isMobile,
-      }),
-    ],
-    [isMobile]
+  const autoplayPlugin = React.useRef(
+      Autoplay({ delay: 3000, stopOnInteraction: true, stopOnMouseEnter: true })
   );
+  
+  React.useEffect(() => {
+    if (isMobile) {
+      autoplayPlugin.current.play();
+    } else {
+      if (autoplayPlugin.current.isPlaying()) {
+        autoplayPlugin.current.stop();
+      }
+    }
+  }, [isMobile]);
+
 
   return (
     <section
@@ -59,7 +62,7 @@ export default function Testimonials() {
             align: "start",
             loop: true,
           }}
-          plugins={plugins}
+          plugins={[autoplayPlugin.current]}
           className="w-full max-w-4xl mx-auto"
         >
           <CarouselContent>
