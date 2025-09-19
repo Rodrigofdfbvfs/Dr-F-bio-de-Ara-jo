@@ -104,11 +104,29 @@
   position: relative;
   background-color: rgba(255, 255, 255, 0.1);
   overflow: hidden;
-  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+  transition: color 0.3s ease, border-color 0.3s ease;
+}
+
+.card-animated-hover::before {
+  content: "";
+  position: absolute;
+  width: 150%;
+  height: 150%;
+  top: -40%;
+  left: -40%;
+  transform: translate(-50%,-50%) rotate(45deg);
+  background-color: #2f3e46;
+  z-index: 0;
+  transition: 0.8s;
+}
+
+.card-animated-hover:hover::before {
+  top: 50%;
+  left: 50%;
+  transform: translate(-45%,-45%) rotate(45deg);
 }
 
 .card-animated-hover:hover {
-  background-color: #2f3e46;
   color: #ffffff;
   border-color: transparent;
 }
