@@ -21,11 +21,11 @@ export default function About() {
                 />
             )}
           </div>
-          <div className="flex flex-col items-center md:items-start">
-            <h2 className="font-headline text-3xl md:text-4xl font-bold text-foreground mb-6 text-center md:text-center w-full">
+          <div className="flex flex-col items-center md:items-center">
+            <h2 className="font-headline text-3xl md:text-4xl font-bold text-foreground mb-6 text-center w-full">
               Sobre o Doutor
             </h2>
-            <div className="space-y-4 text-muted-foreground text-lg leading-relaxed text-center md:text-left">
+            <div className="space-y-4 text-muted-foreground text-lg leading-relaxed text-center">
               <p>
                 Sou Fábio Araújo, neuropsicanalista e psicotraumatologista. Minha missão é oferecer um atendimento acolhedor e individualizado, ajudando pessoas a superar desafios emocionais, compreender suas dores e reencontrar equilíbrio. Com uma abordagem que une a profundidade da psicanálise e os avanços da neurociência, busco criar um espaço seguro para que cada pessoa possa explorar sua história, ressignificar traumas e construir uma vida com mais sentido e bem-estar.
               </p>
