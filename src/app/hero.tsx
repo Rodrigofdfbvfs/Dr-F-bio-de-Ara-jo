@@ -6,7 +6,7 @@ export default function Hero() {
   const heroImage = PlaceHolderImages.find(p => p.id === 'hero-background');
   
   return (
-    <section className="relative overflow-hidden bg-white min-h-[86vh]">
+    <section className="relative overflow-hidden bg-white min-h-[86vh] flex items-center bg-cover bg-center md:bg-hero-gradient md:bg-none">
       {heroImage && (
           <Image
               src={heroImage.imageUrl}
@@ -18,10 +18,10 @@ export default function Hero() {
           />
       )}
       
-      <div className="absolute inset-0 bg-primary/[.65] md:bg-primary/[.88] z-10 md:w-[52%] md:max-w-[560px]"></div>
+      <div className="absolute inset-0 bg-primary/[.65] md:hidden z-10"></div>
 
-      <div className="relative z-20 container mx-auto px-6 py-[72px] min-h-[86vh] flex flex-col justify-center items-center md:items-start">
-        <div className="max-w-md text-center md:text-left">
+      <div className="relative z-20 container mx-auto px-6 md:px-4 py-[72px] flex flex-col justify-center items-center md:items-start w-full md:w-auto">
+        <div className="max-w-md md:max-w-xl text-center md:text-left">
             <h1 className="font-headline text-white font-bold leading-tight text-[clamp(40px,5vw,56px)] mb-4">
                 Cuidando da sua mente para você<br /> <span className="text-foreground font-extrabold">viver melhor.</span>
             </h1>
