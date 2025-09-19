@@ -20,9 +20,9 @@ export default function Hero() {
         )}
       </div>
       
-      <div className="absolute inset-0 bg-white/50 md:bg-gradient-to-r from-white/80 to-transparent"></div>
+      <div className="absolute inset-0 bg-gradient-to-r from-white/80 to-transparent"></div>
 
-      <div className="relative container mx-auto px-4 w-full">
+      <div className="container mx-auto px-4 w-full">
         <div className="max-w-2xl text-center md:text-left">
           <h1 className="font-headline text-5xl md:text-6xl lg:text-7xl font-bold leading-tight">
             Cuidando <br /> da sua mente <br /> para você <br /> <span className="text-primary drop-shadow-sm">viver melhor.</span>
