@@ -99,3 +99,32 @@
   transform: scale(1.05);
   box-shadow: 0px 4px 12px rgba(0,0,0,0.3), 0px 0px 22px 6px #ffffff;
 }
+
+.card-animated-hover {
+  background: rgba(255, 255, 255, 0.1);
+  overflow: hidden;
+}
+
+.card-animated-hover::before {
+  content: "";
+  position: absolute;
+  width: 150%;
+  height: 150%;
+  top: -40%;
+  left: -40%;
+  transform: translate(-50%, -50%) rotate(45deg);
+  background-image: linear-gradient(90deg, #587e8b, #c0dee9);
+  z-index: 0;
+  transition: 0.8s;
+}
+
+.card-animated-hover:hover::before {
+  top: 50%;
+  left: 50%;
+  transform: translate(-45%, -45%) rotate(45deg);
+}
+
+.card-animated-hover * {
+  z-index: 3 !important;
+  position: relative;
+}
