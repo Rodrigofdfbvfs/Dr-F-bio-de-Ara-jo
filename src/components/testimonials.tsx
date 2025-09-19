@@ -1,4 +1,7 @@
-import { Card, CardContent } from "@/components/ui/card";
+"use client";
+
+import React from "react";
+import Image from "next/image";
 import {
   Carousel,
   CarouselContent,
@@ -8,13 +11,32 @@ import {
 } from "@/components/ui/carousel";
 import { feedbackImages } from "@/lib/data";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
-import Image from "next/image";
+import Autoplay from "embla-carousel-autoplay";
+import { useIsMobile } from "@/hooks/use-mobile";
 
 export default function Testimonials() {
-  const testimonialsBg = PlaceHolderImages.find(p => p.id === 'testimonials-background');
+  const testimonialsBg = PlaceHolderImages.find(
+    (p) => p.id === "testimonials-background"
+  );
+  const isMobile = useIsMobile();
+
+  const plugins = React.useMemo(
+    () => [
+      Autoplay({
+        delay: 3000,
+        stopOnInteraction: true,
+        stopOnMouseEnter: true,
+        active: isMobile,
+      }),
+    ],
+    [isMobile]
+  );
 
   return (
-    <section id="testimonials" className="relative w-full py-16 md:py-24 text-primary-foreground">
+    <section
+      id="testimonials"
+      className="relative w-full py-16 md:py-24 text-primary-foreground"
+    >
       {testimonialsBg && (
         <Image
           src={testimonialsBg.imageUrl}
@@ -25,7 +47,7 @@ export default function Testimonials() {
         />
       )}
       <div className="absolute inset-0 bg-primary/80"></div>
-      
+
       <div className="relative container mx-auto px-4">
         <div className="text-center max-w-3xl mx-auto">
           <h2 className="font-headline text-3xl md:text-4xl font-bold text-primary-foreground mb-12">
@@ -37,11 +59,15 @@ export default function Testimonials() {
             align: "start",
             loop: true,
           }}
+          plugins={plugins}
           className="w-full max-w-4xl mx-auto"
         >
           <CarouselContent>
             {feedbackImages.map((feedback, index) => (
-              <CarouselItem key={index} className="md:basis-1/2 lg:basis-1/3 slide">
+              <CarouselItem
+                key={index}
+                className="md:basis-1/2 lg:basis-1/3 slide"
+              >
                 <div className="p-1 h-full">
                   <Image
                     src={feedback.src}
