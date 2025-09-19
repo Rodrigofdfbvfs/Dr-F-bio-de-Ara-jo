@@ -28,10 +28,10 @@ export default function Hero() {
             <h1 className="font-headline text-foreground font-extrabold leading-tight text-[clamp(28px,4vw,52px)] max-w-[14ch] mb-3">
                 Cuidando da sua mente para você viver melhor.
             </h1>
-            <div className="font-headline text-[#384049] leading-relaxed text-[clamp(16px,1.4vw,18px)] mb-5 max-w-[45ch]">
+            <div className="font-headline text-[#384049] leading-relaxed text-[clamp(16px,1.4vw,18px)] mb-5 max-w-[40ch]">
               <p>A neuropsicanálise une conhecimento e acolhimento para ajudar você a superar desafios emocionais, transformar padrões e construir uma vida mais equilibrada.</p>
             </div>
-            <div className="text-center lg:text-left mt-4">
+            <div className="text-center lg:text-left mt-8">
                 <a href="#contact">
                     <Button
                     size="lg"
