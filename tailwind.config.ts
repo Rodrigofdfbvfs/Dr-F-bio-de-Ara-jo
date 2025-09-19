@@ -22,7 +22,7 @@ export default {
       },
       fontFamily: {
         body: ['Nunito Sans', 'sans-serif'],
-        headline: ['Brawler', 'serif'],
+        headline: ['Domine', 'serif'],
         sans: ['Nunito Sans', 'sans-serif'],
       },
       colors: {
