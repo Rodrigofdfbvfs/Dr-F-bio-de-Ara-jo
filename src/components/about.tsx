@@ -9,17 +9,19 @@ export default function About() {
     <section id="about" className="w-full py-16 md:py-24 bg-secondary">
       <div className="container mx-auto px-4">
         <div className="grid md:grid-cols-2 gap-12 items-center">
-          <div className="w-full max-w-sm mx-auto">
-             {doctorImage && (
-                <Image
-                    src={doctorImage.imageUrl}
-                    alt={doctorImage.description}
-                    width={500}
-                    height={500}
-                    className="aspect-square object-cover"
-                    data-ai-hint={doctorImage.imageHint}
-                />
-            )}
+          <div className="flex justify-center">
+            <div className="relative w-[300px] h-[300px] rounded-full overflow-hidden bg-[#e0f1f8] flex items-center justify-center">
+              {doctorImage && (
+                  <Image
+                      src={doctorImage.imageUrl}
+                      alt={doctorImage.description}
+                      width={300}
+                      height={300}
+                      className="object-contain"
+                      data-ai-hint={doctorImage.imageHint}
+                  />
+              )}
+            </div>
           </div>
           <div className="flex flex-col items-center md:items-center">
             <h2 className="font-headline text-3xl md:text-4xl font-bold text-foreground mb-6 text-center w-full">
