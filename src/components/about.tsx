@@ -10,18 +10,16 @@ export default function About() {
       <div className="container mx-auto px-4">
         <div className="grid md:grid-cols-2 gap-12 items-center">
           <div className="flex justify-center">
-            <div className="relative w-[300px] h-[300px] md:w-[400px] md:h-[400px] rounded-full overflow-hidden bg-[#e0f1f8] flex items-center justify-center">
               {doctorImage && (
                   <Image
                       src={doctorImage.imageUrl}
                       alt={doctorImage.description}
                       width={400}
                       height={400}
-                      className="object-contain"
+                      className="rounded-lg shadow-lg"
                       data-ai-hint={doctorImage.imageHint}
                   />
               )}
-            </div>
           </div>
           <div className="flex flex-col items-center md:items-center">
             <h2 className="font-headline text-3xl md:text-4xl font-bold text-foreground mb-6 text-center w-full">
