@@ -16,7 +16,7 @@ export default function About() {
                       alt={doctorImage.description}
                       width={400}
                       height={400}
-                      className="rounded-lg shadow-lg"
+                      className=""
                       data-ai-hint={doctorImage.imageHint}
                   />
               )}
