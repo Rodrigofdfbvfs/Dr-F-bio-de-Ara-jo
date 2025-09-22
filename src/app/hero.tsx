@@ -14,7 +14,7 @@ export default function Hero() {
               src={heroImage.imageUrl}
               alt={heroImage.description}
               fill
-              className="object-cover object-left md:object-center hidden md:block"
+              className="object-cover object-center hidden md:block"
               priority
               data-ai-hint={heroImage.imageHint}
           />
