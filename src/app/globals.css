@@ -133,7 +133,6 @@
 
 /* DESKTOP – pode preencher a área */
 .hero {
-  background-image: url('https://imgur.com/dNXJTmV.jpg');
   background-position: right center; /* mantém o rosto visível */
   background-size: cover; /* desktop pode cortar um pouco */
   background-repeat: no-repeat;
@@ -151,6 +150,13 @@
   background: transparent;
   pointer-events:none;
   z-index: 1;
+}
+
+/* DESKTOP */
+@media (min-width: 1441px) {
+  .hero {
+    background-image: url('https://imgur.com/dNXJTmV.jpg');
+  }
 }
 
 /* NOTEBOOK */
