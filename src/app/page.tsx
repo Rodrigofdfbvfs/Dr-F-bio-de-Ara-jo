@@ -6,6 +6,7 @@ import Testimonials from "@/components/testimonials";
 import Faq from "@/components/faq";
 import Location from "@/components/location";
 import Footer from "@/components/footer";
+import Certificates from "@/components/certificates";
 
 export default function Home() {
   return (
@@ -16,6 +17,7 @@ export default function Home() {
         <Benefits />
         <About />
         <Testimonials />
+        <Certificates />
         <Faq />
         <Location />
       </main>
