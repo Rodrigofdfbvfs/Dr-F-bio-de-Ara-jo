@@ -153,6 +153,13 @@
   z-index: 1;
 }
 
+/* NOTEBOOK */
+@media (min-width: 769px) and (max-width: 1440px) {
+  .hero {
+    background-image: url('https://imgur.com/4WRLtoc');
+  }
+}
+
 /* MOBILE – NÃO PODE CORTAR */
 @media (max-width: 768px){
   .hero{
