@@ -14,7 +14,7 @@ export default function Hero() {
               src={heroImage.imageUrl}
               alt={heroImage.description}
               fill
-              className="object-contain object-left md:object-center hidden md:block"
+              className="object-cover object-left md:object-center hidden md:block"
               priority
               data-ai-hint={heroImage.imageHint}
           />
@@ -24,7 +24,7 @@ export default function Hero() {
               src={heroImageMobile.imageUrl}
               alt={heroImageMobile.description}
               fill
-              className="object-contain object-center block md:hidden"
+              className="object-cover object-center block md:hidden"
               priority
               data-ai-hint={heroImageMobile.imageHint}
           />
@@ -51,7 +51,7 @@ export default function Hero() {
             </div>
         </div>
       </div>
-      <div className="absolute bottom-0 left-0 right-0 z-20">
+      <div className="absolute bottom-0 left-0 right-0 z-10">
         <div className="container mx-auto px-4 py-4">
           <div className="flex justify-center md:justify-around items-center gap-4 md:gap-8 flex-wrap">
             <div className="flex items-center gap-3 text-white">
