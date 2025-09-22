@@ -7,6 +7,12 @@
       "imageHint": "calm abstract"
     },
     {
+      "id": "hero-background-mobile",
+      "description": "Abstract background image for the hero section on mobile",
+      "imageUrl": "https://i.imgur.com/6VEW668.jpg",
+      "imageHint": "calm abstract"
+    },
+    {
       "id": "doctor-photo",
       "description": "Foto do Dr. Fábio Araújo",
       "imageUrl": "https://i.imgur.com/PVvsPjH.png",

@@ -4,6 +4,7 @@ import { PlaceHolderImages } from "@/lib/placeholder-images";
 
 export default function Hero() {
   const heroImage = PlaceHolderImages.find(p => p.id === 'hero-background');
+  const heroImageMobile = PlaceHolderImages.find(p => p.id === 'hero-background-mobile');
   
   return (
     <section className="relative overflow-hidden bg-white min-h-[86vh] flex items-center bg-cover bg-center">
@@ -12,9 +13,19 @@ export default function Hero() {
               src={heroImage.imageUrl}
               alt={heroImage.description}
               fill
-              className="object-cover object-left md:object-center"
+              className="object-cover object-left md:object-center hidden md:block"
               priority
               data-ai-hint={heroImage.imageHint}
+          />
+      )}
+      {heroImageMobile && (
+          <Image
+              src={heroImageMobile.imageUrl}
+              alt={heroImageMobile.description}
+              fill
+              className="object-cover object-center block md:hidden"
+              priority
+              data-ai-hint={heroImageMobile.imageHint}
           />
       )}
       
