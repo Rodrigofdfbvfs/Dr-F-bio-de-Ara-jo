@@ -29,13 +29,13 @@ export default function Certificates() {
         </div>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {certificates.map((cert, index) => (
-            <div key={index} className="flex justify-center">
+            <div key={index} className="flex justify-center overflow-hidden rounded-lg">
               <Image
                 src={cert.src}
                 alt={cert.alt}
                 width={400}
                 height={560}
-                className="object-contain"
+                className="object-contain transition-transform duration-300 ease-in-out hover:scale-105"
                 data-ai-hint={cert.hint}
               />
             </div>
