@@ -1,28 +1,15 @@
 import { Button } from "@/components/ui/button";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { Video, Landmark } from 'lucide-react';
-import Image from "next/image";
 
 export default function Hero() {
   const heroImage = PlaceHolderImages.find(p => p.id === 'hero-background');
   
   return (
-    <section className="hero">
-      {heroImage && (
-        <Image
-          src={heroImage.imageUrl}
-          alt={heroImage.description}
-          layout="fill"
-          objectFit="cover"
-          className="absolute inset-0 w-full h-full md:hidden"
-          data-ai-hint={heroImage.imageHint}
-        />
-      )}
-      <div 
-        className="absolute inset-0 hidden md:block"
-        style={{ backgroundImage: heroImage ? `url(${heroImage.imageUrl})` : 'none' }}
-      ></div>
-      
+    <section 
+      className="hero" 
+      style={{ backgroundImage: heroImage ? `url(${heroImage.imageUrl})` : 'none' }}
+    >
       <div className="hero__content relative z-20 container mx-auto px-6 md:px-4 flex flex-col justify-center items-center md:items-start w-full">
         <div className="max-w-md md:max-w-xl text-center md:text-left">
             <h1 className="font-headline text-white font-bold leading-tight text-[clamp(40px,5vw,56px)] mb-4 drop-shadow-md">
