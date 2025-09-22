@@ -51,7 +51,7 @@ export default function Hero() {
             </div>
         </div>
       </div>
-      <div className="absolute bottom-0 left-0 right-0 z-20 bg-black/30 backdrop-blur-sm">
+      <div className="absolute bottom-0 left-0 right-0 z-20">
         <div className="container mx-auto px-4 py-4">
           <div className="flex justify-center md:justify-around items-center gap-4 md:gap-8 flex-wrap">
             <div className="flex items-center gap-3 text-white">
