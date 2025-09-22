@@ -1,14 +1,10 @@
 import { Button } from "@/components/ui/button";
-import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { Video, Landmark } from 'lucide-react';
 
 export default function Hero() {
-  const heroImage = PlaceHolderImages.find(p => p.id === 'hero-background');
-  
   return (
     <section 
-      className="hero" 
-      style={{ backgroundImage: heroImage ? `url(${heroImage.imageUrl})` : 'none' }}
+      className="hero"
     >
       <div className="hero__content relative z-20 container mx-auto px-6 md:px-4 flex flex-col justify-center items-center md:items-start w-full">
         <div className="max-w-md md:max-w-xl text-center md:text-left">
