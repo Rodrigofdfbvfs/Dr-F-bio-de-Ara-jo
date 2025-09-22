@@ -52,10 +52,10 @@ export default function Benefits() {
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {benefitsList.map((benefit, index) => (
-            <Card key={index} className="card-animated-hover bg-transparent rounded-[20px] border-2 border-primary p-6 text-primary">
+            <Card key={index} className="group card-animated-hover bg-transparent rounded-[20px] border-2 border-primary p-6 text-primary">
               <CardHeader className="flex flex-col items-center text-center p-0 mb-4">
-                <div className="p-4 bg-transparent rounded-full mb-4">
-                  <benefit.icon className="h-8 w-8" />
+                <div className="p-4 bg-transparent rounded-full mb-4 h-[72px]">
+                  <benefit.icon className="h-8 w-8 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                 </div>
                 <CardTitle className="font-headline text-xl">{benefit.title}</CardTitle>
               </CardHeader>
