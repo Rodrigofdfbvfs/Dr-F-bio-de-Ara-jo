@@ -57,10 +57,10 @@ export default function Benefits() {
                 <div className="p-4 bg-transparent rounded-full mb-4 h-[72px]">
                   <benefit.icon className="h-8 w-8 opacity-0 group-hover:opacity-100 group-hover:text-white transition-opacity duration-300" />
                 </div>
-                <CardTitle className="font-headline text-xl">{benefit.title}</CardTitle>
+                <CardTitle className="font-headline text-xl group-hover:text-white transition-colors duration-300">{benefit.title}</CardTitle>
               </CardHeader>
               <CardContent className="p-0">
-                <p className="text-center opacity-80">{benefit.description}</p>
+                <p className="text-center opacity-80 group-hover:text-white group-hover:opacity-100 transition-colors duration-300">{benefit.description}</p>
               </CardContent>
             </Card>
           ))}
