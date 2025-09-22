@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { Button } from "@/components/ui/button";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
+import { Video, Landmark } from 'lucide-react';
 
 export default function Hero() {
   const heroImage = PlaceHolderImages.find(p => p.id === 'hero-background');
@@ -29,7 +30,7 @@ export default function Hero() {
           />
       )}
       
-      <div className="relative z-20 container mx-auto px-6 md:px-4 py-[280px] flex flex-col justify-center items-center md:items-start w-full">
+      <div className="relative z-20 container mx-auto px-6 md:px-4 pt-20 pb-40 flex flex-col justify-center items-center md:items-start w-full">
         <div className="max-w-md md:max-w-xl text-center md:text-left">
             <h1 className="font-headline text-white font-bold leading-tight text-[clamp(40px,5vw,56px)] mb-4 drop-shadow-md">
                 Cuidando da sua<br />mente para você<br /><span className="text-white font-extrabold">viver melhor.</span>
@@ -47,8 +48,21 @@ export default function Hero() {
                       Entrar em contato
                   </Button>
               </a>
-              <p className="mt-4 text-white font-body drop-shadow-md">Atendimentos online e presenciais</p>
             </div>
+        </div>
+      </div>
+      <div className="absolute bottom-0 left-0 right-0 z-20 bg-black/30 backdrop-blur-sm">
+        <div className="container mx-auto px-4 py-4">
+          <div className="flex justify-center md:justify-around items-center gap-4 md:gap-8 flex-wrap">
+            <div className="flex items-center gap-3 text-white">
+              <Video className="w-6 h-6" />
+              <span className="font-body text-base drop-shadow-md">Atendimento Online</span>
+            </div>
+            <div className="flex items-center gap-3 text-white">
+              <Landmark className="w-6 h-6" />
+              <span className="font-body text-base drop-shadow-md">Atendimento Presencial</span>
+            </div>
+          </div>
         </div>
       </div>
     </section>
