@@ -23,8 +23,8 @@ export default function Certificates() {
     <section id="certificates" className="w-full py-16 md:py-24 bg-secondary">
       <div className="container mx-auto px-4">
         <div className="text-center max-w-3xl mx-auto">
-          <h2 className="font-headline text-3xl md:text-4xl font-bold text-foreground mb-12">
-            Certificados e Formação
+          <h2 className="font-headline text-3xl md:text-4xl font-bold text-primary mb-12">
+            Presença na Mídia
           </h2>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
