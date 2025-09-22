@@ -127,7 +127,7 @@
 }
 
 .card-animated-hover:hover {
-  color: #ffffff;
+  color: #ffffff !important;
   border-color: transparent;
 }
 

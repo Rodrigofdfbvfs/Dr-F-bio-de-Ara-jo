@@ -55,7 +55,7 @@ export default function Benefits() {
             <Card key={index} className="group card-animated-hover bg-transparent rounded-[20px] border-2 border-primary p-6 text-primary">
               <CardHeader className="flex flex-col items-center text-center p-0 mb-4">
                 <div className="p-4 bg-transparent rounded-full mb-4 h-[72px]">
-                  <benefit.icon className="h-8 w-8 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+                  <benefit.icon className="h-8 w-8 opacity-0 group-hover:opacity-100 group-hover:text-white transition-opacity duration-300" />
                 </div>
                 <CardTitle className="font-headline text-xl">{benefit.title}</CardTitle>
               </CardHeader>
