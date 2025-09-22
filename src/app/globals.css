@@ -162,7 +162,7 @@
   .hero{
     background-image: url('https://i.imgur.com/1yMhXSq.jpg');
     min-height: 90vh; /* ocupa a tela inteira */
-    background-size: contain; /* mostra a imagem inteira, com object-fit */
+    background-size: cover; /* mostra a imagem inteira, com object-fit */
     background-position: top center; /* alinha o topo (não corta a cabeça) */
     background-repeat: no-repeat;
     padding-top: max(16px, env(safe-area-inset-top)); /* espaço p/ barra do iOS */
