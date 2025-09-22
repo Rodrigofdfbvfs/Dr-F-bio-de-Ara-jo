@@ -154,16 +154,20 @@
   position:absolute; inset:0;
   background: linear-gradient(90deg, rgba(88,126,139,.85) 0%, rgba(88,126,139,.65) 60%, rgba(88,126,139,0) 100%);
   pointer-events:none;
+  z-index: 1;
 }
 
 /* MOBILE – NÃO PODE CORTAR */
 @media (max-width: 768px){
   .hero{
     min-height: 100svh; /* ocupa a tela inteira */
-    background-size: contain; /* mostra a imagem inteira, sem cortes */
+    background-size: cover; /* mostra a imagem inteira, com object-fit */
     background-position: top center; /* alinha o topo (não corta a cabeça) */
     background-repeat: no-repeat;
     padding-top: max(16px, env(safe-area-inset-top)); /* espaço p/ barra do iOS */
+  }
+  .hero > img {
+    object-fit: contain;
   }
   /* overlay ocupa tudo no mobile, mais leve */
   .hero::before{
@@ -173,9 +177,4 @@
   .hero .hero__content{
     padding-top: clamp(72px, 14vh, 140px); /* ajuste se necessário */
   }
-}
-
-/* GARANTIA: se a imagem for um <img> e não um background */
-.hero img.bg {
-  width:100%; height:auto; object-fit: contain; display:block;
 }
