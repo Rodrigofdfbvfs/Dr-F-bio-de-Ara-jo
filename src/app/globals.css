@@ -137,7 +137,7 @@
   background-size: cover; /* desktop pode cortar um pouco */
   background-repeat: no-repeat;
   position: relative;
-  min-height: 86vh;
+  min-height: 100vh;
   display: flex;
   align-items: center;
   background-color: hsl(var(--primary));
