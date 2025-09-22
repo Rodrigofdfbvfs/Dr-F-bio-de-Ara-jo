@@ -162,7 +162,8 @@
 /* NOTEBOOK */
 @media (min-width: 769px) and (max-width: 1440px) {
   .hero {
-    background-image: url('https://imgur.com/4WRLtoc');
+    background-image: url('https://imgur.com/4WRLtoc.jpg');
+    background-size: contain;
   }
 }
 

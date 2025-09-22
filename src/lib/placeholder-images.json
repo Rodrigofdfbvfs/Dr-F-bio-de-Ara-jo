@@ -3,14 +3,20 @@
     {
       "id": "hero-background",
       "description": "Abstract background image for the hero section",
-      "imageUrl": "https://imgur.com/dNXJTmV.jpg",
+      "imageUrl": "https://i.imgur.com/dNXJTmV.jpg",
       "imageHint": "calm abstract"
     },
     {
       "id": "hero-background-mobile",
       "description": "Abstract background image for the hero section on mobile",
-      "imageUrl": "https://i.imgur.com/6VEW668.jpg",
+      "imageUrl": "https://i.imgur.com/1yMhXSq.jpg",
       "imageHint": "calm abstract"
+    },
+    {
+      "id": "hero-background-notebook",
+      "description": "Background image for the hero section on notebook",
+      "imageUrl": "https://i.imgur.com/4WRLtoc.jpg",
+      "imageHint": "doctor background"
     },
     {
       "id": "doctor-photo",
