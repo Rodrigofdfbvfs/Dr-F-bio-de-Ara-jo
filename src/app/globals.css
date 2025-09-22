@@ -147,7 +147,7 @@
 .hero::before{
   content:"";
   position:absolute; inset:0;
-  background: linear-gradient(90deg, rgba(88,126,139,.85) 0%, rgba(88,126,139,.65) 60%, rgba(88,126,139,0) 100%);
+  background: transparent;
   pointer-events:none;
   z-index: 1;
 }
@@ -155,7 +155,7 @@
 /* MOBILE – NÃO PODE CORTAR */
 @media (max-width: 768px){
   .hero{
-    background-image: url('https://i.imgur.com/1yMhXSq.jpg');
+    background-image: url('https://imgur.com/1yMhXSq');
     min-height: 100vh; /* ocupa a tela inteira */
     background-size: cover; /* mostra a imagem inteira, com object-fit */
     background-position: top center; /* alinha o topo (não corta a cabeça) */
@@ -167,7 +167,7 @@
   }
   /* overlay ocupa tudo no mobile, mais leve */
   .hero::before{
-    background: rgba(88,126,139,0);
+    background: transparent;
   }
   /* empurra o texto para baixo do menu fixo (ajuste H conforme seu header) */
   .hero .hero__content{
