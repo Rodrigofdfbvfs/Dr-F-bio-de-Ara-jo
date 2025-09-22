@@ -35,7 +35,7 @@ export default function Certificates() {
                 alt={cert.alt}
                 width={400}
                 height={560}
-                className="rounded-lg shadow-lg object-contain"
+                className="object-contain"
                 data-ai-hint={cert.hint}
               />
             </div>
