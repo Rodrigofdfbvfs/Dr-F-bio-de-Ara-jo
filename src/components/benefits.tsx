@@ -1,5 +1,4 @@
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import type { LucideIcon } from "lucide-react";
 
 interface Benefit {
   icon: React.ReactNode;
@@ -89,17 +88,17 @@ export default function Benefits() {
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {benefitsList.map((benefit, index) => (
-            <Card key={index} className="bg-background rounded-[20px] border-2 border-primary p-6 text-primary shadow-lg">
+            <Card key={index} className="card-animated-hover group rounded-[20px] border-2 border-primary p-6 text-primary shadow-lg">
               <CardHeader className="flex flex-col items-center text-center p-0 mb-4">
                 <div className="p-4 bg-transparent rounded-full mb-4 h-[72px] flex items-center justify-center">
-                  <div className="h-8 w-8 text-primary">
+                  <div className="h-8 w-8 text-primary group-hover:text-white transition-colors duration-300">
                     {benefit.icon}
                   </div>
                 </div>
-                <CardTitle className="font-headline text-xl text-foreground">{benefit.title}</CardTitle>
+                <CardTitle className="font-headline text-xl text-foreground group-hover:text-white transition-colors duration-300">{benefit.title}</CardTitle>
               </CardHeader>
               <CardContent className="p-0">
-                <p className="text-center text-muted-foreground">{benefit.description}</p>
+                <p className="text-center text-muted-foreground group-hover:text-white transition-colors duration-300">{benefit.description}</p>
               </CardContent>
             </Card>
           ))}
