@@ -131,11 +131,6 @@
   border-color: transparent;
 }
 
-.card-animated-hover * {
-  position: relative;
-  z-index: 2;
-}
-
 /* DESKTOP – pode preencher a área */
 .hero {
   background-position: right center; /* mantém o rosto visível */
@@ -161,7 +156,7 @@
 @media (max-width: 768px){
   .hero{
     background-image: url('https://i.imgur.com/1yMhXSq.jpg');
-    min-height: 90vh; /* ocupa a tela inteira */
+    min-height: 100vh; /* ocupa a tela inteira */
     background-size: cover; /* mostra a imagem inteira, com object-fit */
     background-position: top center; /* alinha o topo (não corta a cabeça) */
     background-repeat: no-repeat;
@@ -172,7 +167,7 @@
   }
   /* overlay ocupa tudo no mobile, mais leve */
   .hero::before{
-    background: rgba(88,126,139,.62);
+    background: rgba(88,126,139,0);
   }
   /* empurra o texto para baixo do menu fixo (ajuste H conforme seu header) */
   .hero .hero__content{
