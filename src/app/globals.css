@@ -135,3 +135,47 @@
   position: relative;
   z-index: 2;
 }
+
+/* DESKTOP – pode preencher a área */
+.hero {
+  background-position: right center; /* mantém o rosto visível */
+  background-size: cover; /* desktop pode cortar um pouco */
+  background-repeat: no-repeat;
+  position: relative;
+  min-height: 86vh;
+  display: flex;
+  align-items: center;
+  background-color: hsl(var(--primary));
+}
+
+/* overlay suave (não mexer no desktop) */
+.hero::before{
+  content:"";
+  position:absolute; inset:0;
+  background: linear-gradient(90deg, rgba(88,126,139,.85) 0%, rgba(88,126,139,.65) 60%, rgba(88,126,139,0) 100%);
+  pointer-events:none;
+}
+
+/* MOBILE – NÃO PODE CORTAR */
+@media (max-width: 768px){
+  .hero{
+    min-height: 100svh; /* ocupa a tela inteira */
+    background-size: contain; /* mostra a imagem inteira, sem cortes */
+    background-position: top center; /* alinha o topo (não corta a cabeça) */
+    background-repeat: no-repeat;
+    padding-top: max(16px, env(safe-area-inset-top)); /* espaço p/ barra do iOS */
+  }
+  /* overlay ocupa tudo no mobile, mais leve */
+  .hero::before{
+    background: rgba(88,126,139,.62);
+  }
+  /* empurra o texto para baixo do menu fixo (ajuste H conforme seu header) */
+  .hero .hero__content{
+    padding-top: clamp(72px, 14vh, 140px); /* ajuste se necessário */
+  }
+}
+
+/* GARANTIA: se a imagem for um <img> e não um background */
+.hero img.bg {
+  width:100%; height:auto; object-fit: contain; display:block;
+}
