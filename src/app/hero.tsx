@@ -29,7 +29,7 @@ export default function Hero() {
           />
       )}
       
-      <div className="relative z-20 container mx-auto px-6 md:px-4 py-[200px] flex flex-col justify-center items-center md:items-start w-full">
+      <div className="relative z-20 container mx-auto px-6 md:px-4 py-[280px] flex flex-col justify-center items-center md:items-start w-full">
         <div className="max-w-md md:max-w-xl text-center md:text-left">
             <h1 className="font-headline text-white font-bold leading-tight text-[clamp(40px,5vw,56px)] mb-4 drop-shadow-md">
                 Cuidando da sua<br />mente para você<br /><span className="text-white font-extrabold">viver melhor.</span>
