@@ -155,7 +155,7 @@
 /* MOBILE – NÃO PODE CORTAR */
 @media (max-width: 768px){
   .hero{
-    background-image: url('https://imgur.com/1yMhXSq');
+    background-image: url('https://imgur.com/1yMhXSq.jpg');
     min-height: 100vh; /* ocupa a tela inteira */
     background-size: cover; /* mostra a imagem inteira, com object-fit */
     background-position: top center; /* alinha o topo (não corta a cabeça) */
