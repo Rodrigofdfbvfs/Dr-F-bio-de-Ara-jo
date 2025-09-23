@@ -2,7 +2,7 @@ import Image from "next/image";
 
 const certificates = [
   {
-    src: "https://i.imgur.com/i8QnvPJ.jpg",
+    src: "https://i.imgur.com/lceJ9nZ.jpg",
     alt: "Certificado 1",
     hint: "certificate document"
   },
