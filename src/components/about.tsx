@@ -16,7 +16,7 @@ export default function About() {
                       alt={doctorImage.description}
                       width={400}
                       height={400}
-                      className=""
+                      className="rounded-full object-cover"
                       data-ai-hint={doctorImage.imageHint}
                   />
               )}
