@@ -7,6 +7,7 @@ import Faq from "@/components/faq";
 import Location from "@/components/location";
 import Footer from "@/components/footer";
 import Certificates from "@/components/certificates";
+import ClinicPresentation from "@/components/clinic-presentation";
 
 export default function Home() {
   return (
@@ -16,6 +17,7 @@ export default function Home() {
         <Explanation />
         <Benefits />
         <About />
+        <ClinicPresentation />
         <Testimonials />
         <Certificates />
         <Faq />
