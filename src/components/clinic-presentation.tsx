@@ -13,28 +13,21 @@ export default function ClinicPresentation() {
           </h2>
         </div>
         <div className="max-w-4xl mx-auto">
-          {/* Wistia Embed Scripts */}
           <Script src="https://fast.wistia.com/player.js" strategy="lazyOnload" />
           <Script src="https://fast.wistia.com/embed/wsgon2bsxu.js" strategy="lazyOnload" type="module" />
-          
-          {/* Inline styles for the player placeholder */}
-          <style>
-            {`
-              wistia-player[media-id='wsgon2bsxu']:not(:defined) { 
-                background: center / contain no-repeat url('https://fast.wistia.com/embed/medias/wsgon2bsxu/swatch'); 
-                display: block; 
-                filter: blur(5px); 
-                height: 100%;
-                padding-top: 55.0%;
-                width: 100%;
-              }
-            `}
-          </style>
-
-          {/* Wistia Player Element */}
+          <style dangerouslySetInnerHTML={{ __html: `
+            wistia-player[media-id='wsgon2bsxu']:not(:defined) { 
+              background: center / contain no-repeat url('https://fast.wistia.com/embed/medias/wsgon2bsxu/swatch'); 
+              display: block; 
+              filter: blur(5px); 
+              height: 100%;
+              padding-top: 55.0%;
+              width: 100%;
+            }
+          `}} />
           <div className="wistia_responsive_padding" style={{ padding: '55.0% 0 0 0', position: 'relative' }}>
             <div className="wistia_responsive_wrapper" style={{ height: '100%', left: 0, position: 'absolute', top: 0, width: '100%' }}>
-                <wistia-player media-id="wsgon2bsxu" aspect="1.8181818181818181" style={{height: '100%', width: '100%'}}></wistia-player>
+              <wistia-player media-id="wsgon2bsxu" aspect="1.8181818181818181" style={{height: '100%', width: '100%'}}></wistia-player>
             </div>
           </div>
         </div>
