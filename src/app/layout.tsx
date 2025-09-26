@@ -3,7 +3,7 @@ import { Toaster } from "@/components/ui/toaster";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "MindBalance Neuro",
+  title: "Dr. Fábio de Araújo - Psicanalista",
   description: "Cuidando da sua mente para você viver melhor.",
 };
 
