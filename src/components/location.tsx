@@ -17,9 +17,9 @@ export default function Location() {
               <CardTitle className="font-headline text-2xl text-foreground text-center">Unidade 1 - Clínica Ressegnifique</CardTitle>
             </CardHeader>
             <CardContent className="text-center">
-              <p className="text-muted-foreground mb-4">Rua Margarida Cortona 769, Canaã, Sete Lagoas MG.</p>
+              <p className="text-muted-foreground mb-4">Rua Santa Luzia, 130, New York, Sete Lagoas MG</p>
               <Button asChild className="btn-3d px-6 py-3 h-auto">
-                <a href="https://www.google.com/maps/search/?api=1&query=Rua+Margarida+Cortona+769+Canaã+Sete+Lagoas+MG" target="_blank" rel="noopener noreferrer">
+                <a href="https://www.google.com/maps/search/?api=1&query=Rua+Santa+Luzia,+130,+New+York,+Sete+Lagoas+MG" target="_blank" rel="noopener noreferrer">
                   <MapPin className="mr-2 h-5 w-5" />
                   Ver no mapa
                 </a>
