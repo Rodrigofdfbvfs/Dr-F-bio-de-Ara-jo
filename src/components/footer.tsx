@@ -22,7 +22,7 @@ export default function Footer() {
             “Quem olha para fora, sonha; quem olha para dentro, desperta.” — Carl Jung
           </p>
           <p className="text-xs text-white/70">
-            © {new Date().getFullYear()} Dr. Fábio Araújo – Todos os direitos reservados.
+            © {new Date().getFullYear()} Dr. Fábio de Araujo – Todos os direitos reservados.
           </p>
         </div>
       </div>
